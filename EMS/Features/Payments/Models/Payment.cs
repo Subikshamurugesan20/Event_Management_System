@@ -1,0 +1,2 @@
+﻿namespace EMS.Features.Payments.Models;
+public class Payment { public int PaymentId { get; set; } public int BookingId { get; set; } public string ClientName { get; set; } = string.Empty; public string EventName { get; set; } = string.Empty; public decimal Amount { get; set; } public DateTime PaymentDate { get; set; } public string Method { get; set; } = string.Empty; public string TransactionId { get; set; } = string.Empty; public string Status { get; set; } = "Pending"; }

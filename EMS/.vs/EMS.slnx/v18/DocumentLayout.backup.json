@@ -1,0 +1,777 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\ConsoleScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Utilities\\ConsoleScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseSync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Database\\DatabaseSync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Constraints.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\SQL\\Constraints.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\SQL\\Tables.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Database\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\SeedData.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\SQL\\SeedData.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\StoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\StoredProcedures\\StoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Client\\DTOs\\ClientProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Repositories\\ClientRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Client\\Repositories\\ClientRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Services\\ClientService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Client\\Services\\ClientService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Repositories\\VenueRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Venues\\Repositories\\VenueRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Services\\VenueService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Venues\\Services\\VenueService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\UI\\ClientDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Client\\UI\\ClientDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\UI\\AdminDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Admin\\UI\\AdminDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\UI\\RefundTableScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Refunds\\UI\\RefundTableScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Repositories\\RefundRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Refunds\\Repositories\\RefundRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Services\\RefundService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Refunds\\Services\\RefundService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Models\\RefundRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Refunds\\Models\\RefundRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\DTOs\\RefundDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Refunds\\DTOs\\RefundDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DataStore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Database\\DataStore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Shared\\Common\\AppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Shared\\Common\\AppUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\FileHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Utilities\\FileHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\EMS.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EMS.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Services\\AdminService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Admin\\Services\\AdminService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfileDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Client\\DTOs\\ClientProfileDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\UI\\BookingTableScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Bookings\\UI\\BookingTableScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Services\\BookingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Bookings\\Services\\BookingService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Repositories\\BookingRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Bookings\\Repositories\\BookingRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Models\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Bookings\\Models\\Booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\DTOs\\BookingDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Bookings\\DTOs\\BookingDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\UI\\AuthenticationScreenInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\UI\\AuthenticationScreenInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Services\\AuthenticationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\Services\\AuthenticationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Repositories\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\Repositories\\UserRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Records\\LoginResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\Records\\LoginResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Models\\LoginSession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\Models\\LoginSession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\DTOs\\AuthenticationDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Authentication\\DTOs\\AuthenticationDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\UI\\AuditLogScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\AuditLogs\\UI\\AuditLogScreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\Services\\AuditLogEntry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\AuditLogs\\Services\\AuditLogEntry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Repositories\\AdminRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Admin\\Repositories\\AdminRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\DTOs\\AdminActionDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Features\\Admin\\DTOs\\AdminActionDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientStoredProcedureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs",
+              "RelativeToolTip": "Infrastructure\\StoredProcedures\\ClientStoredProcedureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:39:14.94Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleScreen.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\ConsoleScreen.cs",
+              "RelativeDocumentMoniker": "Utilities\\ConsoleScreen.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\ConsoleScreen.cs",
+              "RelativeToolTip": "Utilities\\ConsoleScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:52:10.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseSync.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseSync.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Database\\DatabaseSync.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseSync.cs",
+              "RelativeToolTip": "Infrastructure\\Database\\DatabaseSync.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:04:48.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RefundStoredProcedureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs",
+              "RelativeToolTip": "Infrastructure\\StoredProcedures\\RefundStoredProcedureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:54:16.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAEAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:45:00.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Constraints.sql",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Constraints.sql",
+              "RelativeDocumentMoniker": "Infrastructure\\SQL\\Constraints.sql",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Constraints.sql",
+              "RelativeToolTip": "Infrastructure\\SQL\\Constraints.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-10T11:10:07.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SeedData.sql",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\SeedData.sql",
+              "RelativeDocumentMoniker": "Infrastructure\\SQL\\SeedData.sql",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\SeedData.sql",
+              "RelativeToolTip": "Infrastructure\\SQL\\SeedData.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-08T16:23:16.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Database\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DatabaseConnection.cs",
+              "RelativeToolTip": "Infrastructure\\Database\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:04:41.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tables.sql",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Tables.sql",
+              "RelativeDocumentMoniker": "Infrastructure\\SQL\\Tables.sql",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\SQL\\Tables.sql",
+              "RelativeToolTip": "Infrastructure\\SQL\\Tables.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-08T16:20:33.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StoredProcedures.sql",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\StoredProcedures.sql",
+              "RelativeDocumentMoniker": "Infrastructure\\StoredProcedures\\StoredProcedures.sql",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\StoredProcedures.sql",
+              "RelativeToolTip": "Infrastructure\\StoredProcedures\\StoredProcedures.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-09T14:57:24.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ClientProfile.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfile.cs",
+              "RelativeDocumentMoniker": "Features\\Client\\DTOs\\ClientProfile.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfile.cs",
+              "RelativeToolTip": "Features\\Client\\DTOs\\ClientProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:45:56.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Services\\ClientService.cs",
+              "RelativeDocumentMoniker": "Features\\Client\\Services\\ClientService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Services\\ClientService.cs",
+              "RelativeToolTip": "Features\\Client\\Services\\ClientService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:44:09.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Client\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "Features\\Client\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:10:22.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "VenueService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Services\\VenueService.cs",
+              "RelativeDocumentMoniker": "Features\\Venues\\Services\\VenueService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Services\\VenueService.cs",
+              "RelativeToolTip": "Features\\Venues\\Services\\VenueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T08:53:51.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VenueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Repositories\\VenueRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Venues\\Repositories\\VenueRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Venues\\Repositories\\VenueRepository.cs",
+              "RelativeToolTip": "Features\\Venues\\Repositories\\VenueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T08:54:04.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\UI\\ClientDashboard.cs",
+              "RelativeDocumentMoniker": "Features\\Client\\UI\\ClientDashboard.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\UI\\ClientDashboard.cs",
+              "RelativeToolTip": "Features\\Client\\UI\\ClientDashboard.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAwI4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:44:29.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\UI\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Features\\Admin\\UI\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\UI\\AdminDashboard.cs",
+              "RelativeToolTip": "Features\\Admin\\UI\\AdminDashboard.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:06:38.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RefundRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Repositories\\RefundRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Refunds\\Repositories\\RefundRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Repositories\\RefundRepository.cs",
+              "RelativeToolTip": "Features\\Refunds\\Repositories\\RefundRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:49:43.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RefundTableScreen.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\UI\\RefundTableScreen.cs",
+              "RelativeDocumentMoniker": "Features\\Refunds\\UI\\RefundTableScreen.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\UI\\RefundTableScreen.cs",
+              "RelativeToolTip": "Features\\Refunds\\UI\\RefundTableScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:49:52.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RefundService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Services\\RefundService.cs",
+              "RelativeDocumentMoniker": "Features\\Refunds\\Services\\RefundService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Services\\RefundService.cs",
+              "RelativeToolTip": "Features\\Refunds\\Services\\RefundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:49:49.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RefundRequest.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Models\\RefundRequest.cs",
+              "RelativeDocumentMoniker": "Features\\Refunds\\Models\\RefundRequest.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\Models\\RefundRequest.cs",
+              "RelativeToolTip": "Features\\Refunds\\Models\\RefundRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:50:41.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RefundDto.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\DTOs\\RefundDto.cs",
+              "RelativeDocumentMoniker": "Features\\Refunds\\DTOs\\RefundDto.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Refunds\\DTOs\\RefundDto.cs",
+              "RelativeToolTip": "Features\\Refunds\\DTOs\\RefundDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:54:53.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Shared\\Common\\AppUser.cs",
+              "RelativeDocumentMoniker": "Shared\\Common\\AppUser.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Shared\\Common\\AppUser.cs",
+              "RelativeToolTip": "Shared\\Common\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:53:16.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\FileHelper.cs",
+              "RelativeDocumentMoniker": "Utilities\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Utilities\\FileHelper.cs",
+              "RelativeToolTip": "Utilities\\FileHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T05:53:12.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EMS.csproj",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\EMS.csproj",
+              "RelativeDocumentMoniker": "EMS.csproj",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\EMS.csproj",
+              "RelativeToolTip": "EMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T16:03:09.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DataStore.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DataStore.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Database\\DataStore.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\Database\\DataStore.cs",
+              "RelativeToolTip": "Infrastructure\\Database\\DataStore.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAmwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:28:45.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-06-09T04:37:52.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "Features\\Admin\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Services\\AdminService.cs",
+              "RelativeToolTip": "Features\\Admin\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:07:02.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ClientProfileDto.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfileDto.cs",
+              "RelativeDocumentMoniker": "Features\\Client\\DTOs\\ClientProfileDto.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Client\\DTOs\\ClientProfileDto.cs",
+              "RelativeToolTip": "Features\\Client\\DTOs\\ClientProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:39:37.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BookingTableScreen.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\UI\\BookingTableScreen.cs",
+              "RelativeDocumentMoniker": "Features\\Bookings\\UI\\BookingTableScreen.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\UI\\BookingTableScreen.cs",
+              "RelativeToolTip": "Features\\Bookings\\UI\\BookingTableScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:16:10.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "Features\\Bookings\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Services\\BookingService.cs",
+              "RelativeToolTip": "Features\\Bookings\\Services\\BookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:24:46.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Repositories\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Bookings\\Repositories\\BookingRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Repositories\\BookingRepository.cs",
+              "RelativeToolTip": "Features\\Bookings\\Repositories\\BookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:24:39.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Features\\Bookings\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\Models\\Booking.cs",
+              "RelativeToolTip": "Features\\Bookings\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:23:03.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\DTOs\\BookingDto.cs",
+              "RelativeDocumentMoniker": "Features\\Bookings\\DTOs\\BookingDto.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Bookings\\DTOs\\BookingDto.cs",
+              "RelativeToolTip": "Features\\Bookings\\DTOs\\BookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:22:53.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthenticationScreenInfo.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\UI\\AuthenticationScreenInfo.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\UI\\AuthenticationScreenInfo.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\UI\\AuthenticationScreenInfo.cs",
+              "RelativeToolTip": "Features\\Authentication\\UI\\AuthenticationScreenInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:21:59.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginResult.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Records\\LoginResult.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\Records\\LoginResult.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Records\\LoginResult.cs",
+              "RelativeToolTip": "Features\\Authentication\\Records\\LoginResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:21:02.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginSession.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Models\\LoginSession.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\Models\\LoginSession.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Models\\LoginSession.cs",
+              "RelativeToolTip": "Features\\Authentication\\Models\\LoginSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:20:52.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuditLogScreen.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\UI\\AuditLogScreen.cs",
+              "RelativeDocumentMoniker": "Features\\AuditLogs\\UI\\AuditLogScreen.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\UI\\AuditLogScreen.cs",
+              "RelativeToolTip": "Features\\AuditLogs\\UI\\AuditLogScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:19:56.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "Features\\Authentication\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:35:54.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\Services\\AuthenticationService.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Features\\Authentication\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:25:07.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuditLogEntry.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\Services\\AuditLogEntry.cs",
+              "RelativeDocumentMoniker": "Features\\AuditLogs\\Services\\AuditLogEntry.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\AuditLogs\\Services\\AuditLogEntry.cs",
+              "RelativeToolTip": "Features\\AuditLogs\\Services\\AuditLogEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:19:26.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Repositories\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "Features\\Admin\\Repositories\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\Repositories\\AdminRepository.cs",
+              "RelativeToolTip": "Features\\Admin\\Repositories\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T02:18:10.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AuthenticationDtos.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\DTOs\\AuthenticationDtos.cs",
+              "RelativeDocumentMoniker": "Features\\Authentication\\DTOs\\AuthenticationDtos.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Authentication\\DTOs\\AuthenticationDtos.cs",
+              "RelativeToolTip": "Features\\Authentication\\DTOs\\AuthenticationDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T20:19:44.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UserStoredProcedureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs",
+              "RelativeToolTip": "Infrastructure\\StoredProcedures\\UserStoredProcedureRepository.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T16:12:09.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AdminActionDto.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\DTOs\\AdminActionDto.cs",
+              "RelativeDocumentMoniker": "Features\\Admin\\DTOs\\AdminActionDto.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Features\\Admin\\DTOs\\AdminActionDto.cs",
+              "RelativeToolTip": "Features\\Admin\\DTOs\\AdminActionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T00:57:01.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrganizerStoredProcedureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs",
+              "ToolTip": "C:\\Users\\subik\\source\\repos\\CEMS\\CEMS_Updated_Folder_Structure_DB\\EMS\\Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs",
+              "RelativeToolTip": "Infrastructure\\StoredProcedures\\OrganizerStoredProcedureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T17:12:22.426Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

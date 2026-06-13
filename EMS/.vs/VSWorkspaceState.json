@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Features",
+    "\\Features\\Client",
+    "\\Features\\Client\\UI",
+    "\\Infrastructure",
+    "\\Infrastructure\\Database",
+    "\\Infrastructure\\SQL",
+    "\\Infrastructure\\StoredProcedures",
+    "\\obj",
+    "\\Utilities"
+  ],
+  "SelectedNode": "\\Features\\Client\\UI\\ClientDashboard.cs",
+  "PreviewInSolutionExplorer": false
+}

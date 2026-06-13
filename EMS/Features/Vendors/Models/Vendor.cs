@@ -1,0 +1,2 @@
+﻿namespace EMS.Features.Vendors.Models;
+public class Vendor { public int VendorId { get; set; } public string VendorName { get; set; } = string.Empty; public string ServiceType { get; set; } = string.Empty; public string ContactNumber { get; set; } = string.Empty; public decimal Charge { get; set; } public string AvailabilityStatus { get; set; } = "Available"; public string AssignedEvent { get; set; } = string.Empty; public DateTime AssignedEventDate { get; set; } }
